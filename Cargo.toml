@@ -3,6 +3,7 @@ name = "lowbit"
 version = "0.1.0"
 edition = "2024"
 description = "A miniature real-time generative art engine that lives on the Windows desktop."
+license = "MIT"
 build = "build.rs"
 publish = false
 

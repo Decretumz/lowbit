@@ -110,4 +110,4 @@ cargo test
 
 ## License
 
-Not chosen yet. Until a license file appears here, all rights are reserved.
+[MIT](LICENSE)
